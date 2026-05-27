@@ -10,7 +10,6 @@ Cargo.lock
 *.optimized.wasm
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -20,8 +19,6 @@ Cargo.lock
 Thumbs.db
 
 # Environment
-.env
-.env.local
 
 # Logs
 *.log
@@ -35,3 +32,4 @@ build/
 issue.md
 node_modules/
 package-lock.json.bk
+config.bat
