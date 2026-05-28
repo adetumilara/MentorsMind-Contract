@@ -11,7 +11,7 @@
     "generate:session_registry": "stellar contract bindings typescript --wasm ../../target/wasm32-unknown-unknown/release/mentorminds_session_nft.wasm --output-dir ./src/generated/session_registry --overwrite --contract-id CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEZV --network testnet",
     "generate:token": "stellar contract bindings typescript --wasm ../../target/wasm32-unknown-unknown/release/mentorminds_mnt_token.wasm --output-dir ./src/generated/token --overwrite --contract-id CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEZV --network testnet",
     "generate:staking": "stellar contract bindings typescript --wasm ../../target/wasm32-unknown-unknown/release/mentorminds_staking.wasm --output-dir ./src/generated/staking --overwrite --contract-id CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEZV --network testnet",
-    "build": "npm run generate && tsc"
+    "build": "node init && npm run generate && tsc"
   },
   "dependencies": {
     "@stellar/stellar-sdk": "^12.0.0"

@@ -1,6 +1,8 @@
 import re
 import os
 
+import utils.transport
+import utils.session
 def insert_before_last_brace(file_path, content_to_insert, impl_name):
     with open(file_path, 'r', encoding='utf-8') as f:
         content = f.read()
